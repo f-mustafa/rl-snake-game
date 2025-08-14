@@ -1,5 +1,8 @@
 # RL Snake Game Final Project Deliverable  
-**Group 14 – GitHub Repository**  
+**Group 14 – GitHub Repository** 
+
+##Final Project Report 
+https://f-mustafa.github.io/rl-snake-game/Reports/ECS170_FinalProject_14_Report/ECS170_FinalProject_14.html
 
 ### Group Members  
 Shrinidhi Prasanna · Ayse (Aisha) Erel · Imen Belhadj · Fatima Mustafa · Saniya Kotwal · Kamyar Alishahi  
